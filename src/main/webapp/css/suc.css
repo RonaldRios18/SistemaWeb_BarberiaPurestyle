@@ -1,0 +1,128 @@
+@charset "UTF-8";
+body{
+    margin: 0;
+    padding: 0;
+}
+video{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    filter: blur(2px);
+}
+#contenedor{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,  -50%);
+}
+.cajacomple{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-image: linear-gradient(20deg, #61ff56 0%, #8af791 80%);
+    border-radius: 20px;
+    box-shadow: 0 2px 5px #494949;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.cara{
+    position: absolute;
+    top: 20%;
+    width: 70px;
+    height: 70px;
+    background: whitesmoke;
+    border-radius: 50%;
+    border: 1px solid #696969;
+    animation: cara alternate infinite 0.4s linear;
+}
+.ojo1{
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #494949;
+    top: 42%;
+    left: 20%;
+}
+.ojo2{
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #494949;
+    top: 42%;
+    right: 20%;
+}
+.sonrisaboca{
+    position: absolute;
+    top: 50%;
+    left: 41%;
+    width: 7px;
+    height: 7px;
+    border: 2px solid;
+    border-radius: 50%;
+    transform: rotate(45deg);
+    border-color: transparent #494949 #494949 transparent;
+}
+.sombra{
+    width: 70px;
+    height: 10px;
+    background: black;
+    position: absolute;
+    border-radius: 50%;
+    top: 43%;
+    opacity: 0.3s;
+    animation: sombra alternate infinite 0.4s linear;
+}
+.cajacomple h3{
+    position: relative;
+    top: 8%;
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    text-shadow: -1px 2px 3px #494949;
+    font-family: sans-serif;
+    font-weight: 500;
+    letter-spacing: 4px;
+}
+.cajacomple p{
+    position: relative;
+    top: 4%;
+    text-align: center;
+    font-size: 15px;
+    font-family: monospace;
+    color: #696969;
+}
+.btn{
+    position: absolute;
+    top: 80%;
+    display: block;
+    background-color: whitesmoke;
+    border-radius: 30px;
+    font-weight: 550;
+    color: #1f7719;
+    box-shadow: -1px 3px 15px #494949;
+    transition: 0.2s linear;
+    letter-spacing: 4px;
+    font-size: 19px;
+    border: none;
+    text-decoration: none;
+    padding: 15px 30px;
+}
+.btn:hover{
+    transform: scale(1.1);
+}
+@keyframes cara {
+    0%{
+        top: 25%;
+    }
+}
+@keyframes sombra {
+    0%{
+        transform: scale(1.1);
+    }
+}

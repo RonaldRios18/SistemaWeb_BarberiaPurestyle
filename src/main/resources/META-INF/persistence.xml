@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+                                 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd"
+             version="2.1">
+
+    <persistence-unit name="unidadpe" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+
+        <!-- Agrega tus clases entidad aquí -->
+        <class>model.Cliente</class>
+        <class>model.Admin</class>
+        <class>model.Producto</class>
+        <class>model.Categoria</class>
+        <class>model.Barbero</class>
+        <class>model.Sede</class>
+        <class>model.Servicio</class>
+        <class>model.ReservarCita</class>
+        <class>model.BoletaPro</class>
+        <class>model.DetalleBoletaPro</class>
+
+        <properties>
+            <!-- Conexión MySQL -->
+            <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="javax.persistence.jdbc.url" 
+                      value="jdbc:mysql://localhost:3306/BD_PURESTYLE1?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=America/Lima"/>
+            <property name="javax.persistence.jdbc.user" value="root"/>
+            <property name="javax.persistence.jdbc.password" value=""/>
+
+            <!-- Generación de esquema automática -->
+            <property name="javax.persistence.schema-generation.database.action" value="update"/>
+
+            <!-- Logging opcional -->
+            <!-- FINE=  es muy detallado y muestra todo lo que hace EclipseLink (consultas, conexiones, etc.) -->
+            <!-- WARNING= intermedio-->
+            <!-- SEVERE= pocos-->
+            <property name="eclipselink.logging.level" value="FINE"/>
+        </properties>
+    </persistence-unit>
+
+</persistence>
+
